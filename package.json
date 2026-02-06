@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/legoshu01s/ts-js-d/issues"
   },
-  "homepage": "https://github.com/legoshu01s/ts-js-d#readme"
+  "homepage": "https://github.com/legoshu01s/ts-js-d#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
 }
